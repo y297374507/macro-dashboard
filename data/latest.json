@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 04:58:06",
+  "updated_at": "2026-12-23 04:12:12",
   "source_note": "FX and gold from Yahoo Finance chart API. RMB gold price is estimated from XAU/USD and USD/CNY.",
   "errors": [
     "XAUUSD: HTTP Error 404: Not Found"
@@ -9,61 +9,52 @@
       "key": "USDCNY",
       "name": "美元兑人民币",
       "symbol": "USD/CNY",
-      "value": 6.7068,
-      "change_pct": 0.024,
+      "value": 6.7059,
+      "change_pct": 0.01,
       "digits": 4
     },
     {
       "key": "AUDCNY",
       "name": "澳元兑人民币",
       "symbol": "AUD/CNY",
-      "value": 4.3323,
-      "change_pct": -0.044,
+      "value": 4.3407,
+      "change_pct": -0.308,
       "digits": 4
     },
     {
       "key": "EURCNY",
       "name": "欧元兑人民币",
       "symbol": "EUR/CNY",
-      "value": 7.1418,
-      "change_pct": -0.267,
+      "value": 7.1436,
+      "change_pct": -0.474,
       "digits": 4
     },
     {
       "key": "JPYCNY100",
       "name": "100日元兑人民币",
       "symbol": "100JPY/CNY",
-      "value": 4.1339,
-      "change_pct": -0.306,
+      "value": 4.133,
+      "change_pct": -0.33,
       "digits": 4
     },
     {
       "key": "XAUUSD",
       "name": "国际金价",
       "symbol": "XAU/USD",
-      "value": 3617.3,
-      "change_pct": -0.512,
+      "value": 3608.5,
+      "change_pct": 0.033,
       "digits": 2
     },
     {
       "key": "XAUCNYG",
       "name": "人民币金价估算",
       "symbol": "CNY/克",
-      "value": 779.99,
-      "change_pct": -0.489,
+      "value": 777.99,
+      "change_pct": 0.044,
       "digits": 2
     }
   ],
   "history": [
-    {
-      "date": "11-11",
-      "USDCNY": 6.6703,
-      "AUDCNY": 4.5819,
-      "EURCNY": 7.4498,
-      "JPYCNY100": 4.2027,
-      "XAUUSD": 4000.5,
-      "XAUCNYG": 857.93
-    },
     {
       "date": "11-12",
       "USDCNY": 6.6703,
@@ -318,12 +309,21 @@
     },
     {
       "date": "12-22",
-      "USDCNY": 6.7068,
-      "AUDCNY": 4.3323,
-      "EURCNY": 7.1418,
-      "JPYCNY100": 4.1339,
-      "XAUUSD": 3617.3,
-      "XAUCNYG": 779.99
+      "USDCNY": 6.7052,
+      "AUDCNY": 4.3541,
+      "EURCNY": 7.1776,
+      "JPYCNY100": 4.1467,
+      "XAUUSD": 3607.3,
+      "XAUCNYG": 777.65
+    },
+    {
+      "date": "12-23",
+      "USDCNY": 6.7059,
+      "AUDCNY": 4.3407,
+      "EURCNY": 7.1436,
+      "JPYCNY100": 4.133,
+      "XAUUSD": 3608.5,
+      "XAUCNYG": 777.99
     }
   ]
 }
